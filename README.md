@@ -55,6 +55,3 @@ Hyperparameter tuning was performed using GridSearchCV.
 
 ## Conclusion
 The project successfully analyzes medical insurance costs and builds a Machine Learning model to predict insurance charges. XGBoost was selected as the final model based on its performance.
-
-## Author
-MediBuddy Insurance Cost Prediction Project
